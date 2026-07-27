@@ -12,7 +12,7 @@
 ## 🚀 Tech Stack
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode,node.js"/>
 </p>
 
 ---
